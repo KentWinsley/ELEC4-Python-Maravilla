@@ -367,23 +367,23 @@ No manual input is required. The program displays the introductions of the Stude
 
 ### P5 - Student Information File System
 
-[P5 output 1](set2/p5/screenshots/p5_output_1.png)
-[P5 output 2](set2/p5/screenshots/p5_output_2.png)
-[P5 output 3](set2/p5/screenshots/p5_output_3.png)
+![P5 output 1](set2/p5/screenshots/p5_output_1.png)
+![P5 output 2](set2/p5/screenshots/p5_output_2.png)
+![P5 output 3](set2/p5/screenshots/p5_output_3.png)
 
 ### P6 - Recursion Toolkit
 
-[P6 output 1](set2/p6/screenshots/p6_output_1.png)
-[P6 output 2](set2/p6/screenshots/p6_output_2.png)
+![P6 output 1](set2/p6/screenshots/p6_output_1.png)
+![P6 output 2](set2/p6/screenshots/p6_output_2.png)
 
 ### P7 - Student Management System with Classes
 
-[P7 output 1](set2/p7/screenshots/p7_output_1.png)
-[P7 output 2](set2/p7/screenshots/p7_output_2.png)
+![P7 output 1](set2/p7/screenshots/p7_output_1.png)
+![P7 output 2](set2/p7/screenshots/p7_output_2.png)
 
 ### P8 - Inheritance and Polymorphism
 
-[P8 Screenshot](set2/p8/screenshots/p8_output.png)
+![P8 Screenshot](set2/p8/screenshots/p8_output.png)
 
 ---
 
